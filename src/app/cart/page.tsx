@@ -49,7 +49,7 @@ export default function CartPage() {
                       />
                     </div>
                     <div>
-                      <p className="text-sm text-gray-500">Men's Shoes</p>
+                      <p className="text-sm text-gray-500">Men&apos;s Shoes</p>
                       <h3 className="text-lg font-semibold">{item.name}</h3>
                       {item.size && (
                         <p className="text-sm text-gray-500 mt-1">
